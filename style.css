@@ -1,0 +1,55 @@
+/* --- RESET --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+/* --- SFONDO MAESTOSO ANIMATO --- */
+body {
+    background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #00d2ff);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- IL RIQUADRO VETRO SFOCATO (GLASSMORPHISM) --- */
+.container {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 25px;
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+}
+
+/* --- INPUT --- */
+input {
+    width: 100%; padding: 15px; margin-bottom: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px; background: rgba(255, 255, 255, 0.05);
+    color: #fff; outline: none; transition: 0.3s;
+}
+
+/* --- ERRORI (Glow Rosso) --- */
+.input-error {
+    border: 1px solid #ff7675 !important;
+    background: rgba(255, 118, 117, 0.2) !important;
+    box-shadow: 0 0 20px rgba(255, 118, 117, 0.5) !important;
+}
+
+/* Stili generali per i testi */
+.text-danger { color: #ff7675; display: block; margin-bottom: 10px; font-size: 14px; }
+.text-success { color: #55efc4; display: block; margin-bottom: 10px; font-size: 14px; }
+hr { border: 0; height: 1px; background: rgba(255,255,255,0.1); margin: 20px 0; }
+h1 { font-size: 2.5rem; margin-bottom: 10px; }
